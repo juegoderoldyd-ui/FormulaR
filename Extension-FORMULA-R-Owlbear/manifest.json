@@ -1,0 +1,10 @@
+{
+  "name": "FORMULA R",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Mueve los autos de FORMULA R por la pista con el código de la web.",
+  "author": "FORMULA R",
+  "action": { "title": "FORMULA R", "icon": "/icon.svg", "popover": "/index.html", "width": 320, "height": 340 },
+  "background_url": "/fondo.html",
+  "permissions": [{ "name": "clipboard-read", "reason": "Para pegar el código de la carrera con un botón." }]
+}

@@ -1,0 +1,10 @@
+FORMULA R para Owlbear Rodeo
+
+1. Creá una cuenta en https://github.com
+2. En https://github.com/new creá un repositorio público que se llame TUUSUARIO.github.io (con tu usuario exacto).
+3. Subí el CONTENIDO de esta carpeta (no la carpeta en sí) con "uploading an existing file" y tocá Commit changes.
+4. En Settings > Pages elegí Deploy from a branch, main, / (root) y Save. Tarda unos minutos.
+5. En https://www.owlbear.rodeo, en tu perfil, tocá Add Extension y pegá https://TUUSUARIO.github.io/manifest.json
+6. Abrí tu sala y activá FORMULA R en el menú de extensiones.
+
+En cada tramo: en la web tocá "Copiar para Owlbear" y en la sala abrí FORMULA R y tocá "Pegar y mover los autos".
